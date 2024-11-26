@@ -1,0 +1,22 @@
+Summary for Section G3
+
+a) Merge conflict in E1 was resolved by using the GUI in Visual Studio Code just like 
+    in the video.  I selected "Accept Incoming Changes"
+
+b) Changes to HTML files 
+
+    contact.html 
+
+    Lines 23 and 62 both had unnecessary line breaks inside of <a> tags. I put the the
+    text on oneline to make it easier to read and to adhere to HTML best practices.
+
+    about.html 
+
+    Line 66 had unnecessary line breaks inside of <a> tags. I put the the
+    text on oneline to make it easier to read and to adhere to HTML best practices.
+
+    customers.html
+
+    Line 82 had unnecessary line breaks inside of <a> tags. I put the the
+    text on oneline to make it easier to read and to adhere to HTML best practices.
+

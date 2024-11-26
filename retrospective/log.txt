@@ -1,0 +1,192 @@
+commit c3d78a828820453e1632ba462eed56b631045b9c
+Merge: e8894df 44e92af
+Author: Eric Duss <ericduss@MacBook-Pro.local>
+Date:   Mon Nov 25 17:13:17 2024 -0800
+
+    resolved branch merge for README.md
+
+commit e8894dff666eadf7e4b9f5b0b50f834a9026b2f2
+Author: Eric Duss <ericduss@MacBook-Pro.local>
+Date:   Mon Nov 25 17:06:25 2024 -0800
+
+    adds git version to README.md
+
+commit 44e92afe906d9c52e3a3fa9d4fa4c19c43dc2b95
+Author: Eric Duss <ericduss@MacBook-Pro.local>
+Date:   Mon Nov 25 16:52:54 2024 -0800
+
+    adds student ID to README.md
+
+commit 9699b287d4dca95a327fcbdead1c8910ae29f35e
+Author: Eric Duss <ericduss@MacBook-Pro.local>
+Date:   Mon Nov 25 16:46:59 2024 -0800
+
+    creates README.md file due to earlier error
+
+commit ee6695baebaff2e72ac9502b68a3064afdf15f3f
+Author: Eric Duss <ericduss@MacBook-Pro.local>
+Date:   Mon Nov 25 16:15:09 2024 -0800
+
+    makes line 82 easier to read in customers.html
+
+commit 9556eb934ad44cc7444be0796056e524db95f147
+Author: Eric Duss <ericduss@MacBook-Pro.local>
+Date:   Mon Nov 25 16:12:43 2024 -0800
+
+    makes line 66 easier to read in about.html
+
+commit 408be855b34dd9f696006822351c9942e8f0398b
+Author: Eric Duss <ericduss@MacBook-Pro.local>
+Date:   Mon Nov 25 16:10:41 2024 -0800
+
+    makes line 62 easier to read in contact.html
+
+commit 30ddd461cd097898c010894eceddae6bbd336847
+Author: Eric Duss <ericduss@MacBook-Pro.local>
+Date:   Mon Nov 25 15:59:25 2024 -0800
+
+    makes like 23 easier to read in contact.html
+
+commit 190edb58e829703435b3ea94b27bdc428e43b776
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:13:01 2024 +0000
+
+    Upload New File
+
+commit f86574735aa4a57449f8cde1f539010d6ec62aad
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:12:34 2024 +0000
+
+    Upload New File
+
+commit e9a9e312f83e009479fee3e07a7e29165ce2392f
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:12:07 2024 +0000
+
+    Upload New File
+
+commit 04446f4f84b4d41d33fea9de9263ec35bebf7d45
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:11:42 2024 +0000
+
+    Upload New File
+
+commit 9093e4cb9be78547d748ebf9ac6f84c4ebac7e48
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:09:26 2024 +0000
+
+    Upload New File
+
+commit 49deec842ab98acf7363aab5f785ee9d04b2a01c
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:08:49 2024 +0000
+
+    Upload New File
+
+commit 71e4836aee45db5794aa04e52d9adf3e42796086
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:08:19 2024 +0000
+
+    Upload New File
+
+commit b3900dfade4b96f2f383812ec0789eca8d5f0b19
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:05:48 2024 +0000
+
+    Upload New File
+
+commit febf54f5b225b88720c752a5c605f6fe596fe9ef
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:05:01 2024 +0000
+
+    Upload New File
+
+commit 7f122028a3b6c7fe09c8504cf546cd5451c43717
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:04:38 2024 +0000
+
+    Upload New File
+
+commit 36aa379761cc95a1c0cafcbcd475e6faf627ce27
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:04:21 2024 +0000
+
+    Upload New File
+
+commit 328fb84740c175c4515ea772801b1f98d9b9b227
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:04:06 2024 +0000
+
+    Upload New File
+
+commit 09a3e341a33c351cc9b42e3ee59a68a3c7de28f0
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:03:50 2024 +0000
+
+    Upload New File
+
+commit f92ed35a490ffa47647852c267b86a97c597c068
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:03:36 2024 +0000
+
+    Upload New File
+
+commit d204c292b71c6454e4fecd8fdf745ddfeb6722fd
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:03:14 2024 +0000
+
+    Upload New File
+
+commit 36c8a7489d643089b0beff77b2a5d2437b97d060
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:03:00 2024 +0000
+
+    Upload New File
+
+commit 6c298b318e43b3594ca34203f2663bc9de473a2c
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:02:39 2024 +0000
+
+    Upload New File
+
+commit f8c8c1e6f13cdf38e8a475b8c1891ab682ad0683
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:02:25 2024 +0000
+
+    Upload New File
+
+commit 193f110961c6f74a5959cce32a9c2d7d2cfe3ada
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:01:55 2024 +0000
+
+    Upload New File
+
+commit 8e772ed5b2b827552d8b04b6f1bb52e0ce399509
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:01:27 2024 +0000
+
+    Upload New File
+
+commit 5256669b930a48727d2eb229d26cf795626b537f
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 23:00:21 2024 +0000
+
+    Upload New File
+
+commit 0a2f542bb31f1cf41cbc792cd054b4b4b9c9c724
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 22:59:10 2024 +0000
+
+    Add new directory
+
+commit d814e712b421137fe106c05c4005a16ffcf9e491
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 22:58:19 2024 +0000
+
+    Add new directory
+
+commit 19cd2de80a3a79e54682027224e973b88f85b317
+Author: Eric Duss <eric.duss@gmail.com>
+Date:   Mon Nov 25 22:56:31 2024 +0000
+
+    Update file .gitkeep
